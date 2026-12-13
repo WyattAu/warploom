@@ -18,10 +18,16 @@ on:
 # existing in S5. Release now goes through CMake presets directly, which is
 # the same path CI verifies.
 
+permissions:
+  contents: read
+
 jobs:
   package:
     name: "Build release artifacts"
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 60
     steps:
       - name: Checkout
         uses: actions/checkout@v4
