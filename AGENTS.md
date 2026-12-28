@@ -504,3 +504,16 @@ All four presets build warning-free on both compilers. `-Wunused-result` is
   clean in a later batch. The A/B is therefore not statistically conclusive.
   What makes the fix certain is structural, not statistical: the old ordering
   was undefined by the standard, and the new one has no window to hit.
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Contract and structure | `README.md` |
+| Requirements and pitfalls | `AGENTS.md` |
+| Pattern adoption record | `PATTERN_ADOPTION.md` |
+| Build system root | `CMakeLists.txt` |
+| Dependency contract | `dependencies.cmake` |
+| Engine sources | `modules/` |
+| Lean proofs | `proofs/` |
+| Documentation | `docs/`, `mkdocs.yml` |

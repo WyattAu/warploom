@@ -1,0 +1,13 @@
+# warploom
+
+> This file is the operating contract for autonomous work on Warploom. It exists because the project is far larger than any single session: a rendering engine, a deterministic simulation engine, a movie/sequencing tool, 3D modelling and CAD, with determinism and performance as product features rather than afterthoughts. "No steps forward" is not a reachable state, so the process has to be a loop rat
+
+- [AGENTS.md](AGENTS.md)
+- [CMakeLists.txt](CMakeLists.txt)
+- [PATTERN_ADOPTION.md](PATTERN_ADOPTION.md)
+- [README.md](README.md)
+- [dependencies.cmake](dependencies.cmake)
+- [docs](docs/)
+- [mkdocs.yml](mkdocs.yml)
+- [modules](modules/)
+- [proofs](proofs/)
